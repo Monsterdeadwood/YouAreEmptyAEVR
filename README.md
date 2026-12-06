@@ -3,7 +3,9 @@
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the You Are Empty: Absolute Edition thread](https://discord.com/channels/747967102895390741/1569714598318313594)**
 >
-> Get the mod and share feedback in the game’s Flat2VR thread.
+> **[Download VRedux from GitHub Releases](https://github.com/Monsterdeadwood/YouAreEmptyAEVR/releases/latest)**
+>
+> Share feedback in the game’s Flat2VR thread.
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="You Are Empty: Absolute Edition VR" width="690">
@@ -31,7 +33,7 @@ Reach out and touch a solid surface with either hand. Your hands and held weapon
 
 Each run can start under a different sky. Watch the sun and moon move, clouds cast moving shadows, and rain collect on exposed surfaces. Wet surfaces reflect the changing sky as the weather clears.
 
-### <img src="assets/feature-icons/inventory.png" width="20" height="20" alt=""> Start, save and return to the campaign in VR
+### <img src="assets/feature-icons/inventory.png" width="20" height="20" alt=""> Start and resume the campaign in VR
 
 Navigate the original menu with either stick, press **X** to choose, and press **B** to go back. Choose your difficulty, load an existing VR campaign save, or open Options. In gameplay, use the right stick to switch weapons, tap **X** to pick up items, and hold **X** to read notes.
 
