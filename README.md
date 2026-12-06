@@ -9,31 +9,45 @@
   <img src="assets/vr-banner.png" alt="You Are Empty: Absolute Edition VR" width="690">
 </p>
 
+# You Are Empty VRedux
+
+An OpenXR VR mod for **You Are Empty: Absolute Edition** on Windows. The December 4 main-menu build opens the original campaign menu in your headset.
+
 <a name="features"></a>
 
 ## Features
 
-**Head tracking · Tracked right-hand aiming · Independent left hand · Melee with either hand**
+**Stereo OpenXR · 6DoF head tracking · Right-hand weapon aiming · Independent left hand · Melee with either hand**
 
-### <img src="assets/feature-icons/melee.png" width="20" height="20" alt=""> Shoot with one hand and strike with either
+### <img src="assets/feature-icons/melee.png" width="20" height="20" alt=""> Fire with one hand and strike with either
 
-Aim your gun with your right hand and use your free left hand for melee. You can strike with either hand at close range.
+Point the gun with your right hand and keep the left free to strike. Fire both barrels of the Obrez, thrust the rifle bayonet, or use Thunder to grab and throw props. The left trigger action follows the weapon you are holding.
 
 ### <img src="assets/feature-icons/hand.png" width="20" height="20" alt=""> Brace a hand against the wall
 
-Reach out and touch a wall with either hand. It stops at the surface and moves freely again when you pull back.
+Reach out and touch a solid surface with either hand. Your hands and held weapon slide along the surface and move freely again when you pull back.
 
-### <img src="assets/feature-icons/inventory.png" width="20" height="20" alt=""> Switch weapons and open your inventory in VR
+### Watch the rooftops change with the weather
 
-Use the right stick to move through your weapons and open the inventory from the controller, then return directly to the fight.
+Each run can start under a different sky. Watch the sun and moon move, clouds cast moving shadows, and rain collect on exposed surfaces. Wet surfaces reflect the changing sky as the weather clears.
+
+### <img src="assets/feature-icons/inventory.png" width="20" height="20" alt=""> Start, save and return to the campaign in VR
+
+Navigate the original menu with either stick, press **X** to choose, and press **B** to go back. Choose your difficulty, load an existing VR campaign save, or open Options. In gameplay, use the right stick to switch weapons, tap **X** to pick up items, and hold **X** to read notes.
+
+### Choose how the game renders in your headset
+
+Quality, Performance and Native presets let you adjust rendering resolution. The build includes SMAA, FSR 1 in the upscaled profiles, and lighting that responds to lamps and muzzle flashes on your tracked hands and weapon.
 
 <a name="installation"></a>
 
 ## Installation
 
-1. Install the **Absolute Edition** of **You Are Empty** on PC.
-2. **Put the mod archive next to the game’s `.exe`.** Extract the complete archive there and keep the mod folder intact.
-3. Connect PC VR, select your OpenXR runtime, and run **`RUN.bat`** from the extracted mod folder. If the launcher needs the game path, enter it in `GAME_PATH.txt`.
+1. Install **You Are Empty: Absolute Edition** on Windows.
+2. **Put the mod ZIP next to `you_are_empty.exe`.** Extract it there and open the extracted mod folder.
+3. Connect your PC VR headset, activate its OpenXR runtime and run **`RUN.bat`**. If prompted, point the launcher to the folder containing `you_are_empty.exe`.
+
+The original menu opens in VR. **New Game** skips the opening movie in this build. The menu, starting a campaign, loading a save and the exit confirmation were tested in XRSim. Share your headset, OpenXR runtime, game build and reproduction steps in the game’s [Flat2VR thread](https://discord.com/channels/747967102895390741/1569714598318313594).
 
 <a name="screenshots"></a>
 
